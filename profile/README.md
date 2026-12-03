@@ -2,32 +2,21 @@
 
 <h1><img src="https://raw.githubusercontent.com/phoxal/.github/main/profile/assets/phoxal-wordmark.png" alt="PHOXAL" width="360" height="120"></h1>
 
-### Build robots that improve without giving up control.
+### Open-source robotics engineering
 
-Open source · Pre-1.0 · Under active development
-
-[Project vision](https://phoxal.com) · [Framework](https://github.com/phoxal/framework) · [Developer CLI](https://github.com/phoxal/cargo) · [Reference robot](https://github.com/phoxal/robot-rover)
+[Phoxal Studio](https://github.com/phoxal/studio) · [Rust SDK](https://github.com/phoxal/phoxal) · [Project vision](https://phoxal.com/)
 
 </div>
 
-Phoxal is an open-source robotics framework for turning robot experience into observable, repeatable, and deliberately evaluated improvements.
-
-> Every execution should produce evidence for a better next release.
-
-Phoxal keeps authoring, deterministic validation, simulation, execution, observation, evaluation, and explicit promotion in one coherent, inspectable lifecycle.
+Phoxal Studio brings robot design, Rust application development, simulation, and repeatable testing into one desktop application.
+Studio is in active development toward the first stable release.
+Its source and command-line tools live together in the Studio repository.
 
 ## Explore
 
-- [Project vision and public introduction](https://phoxal.com)
-- [Reusable framework and contracts](https://github.com/phoxal/framework)
-- [Developer CLI and execution workflows](https://github.com/phoxal/cargo)
-- [Public rover reference application](https://github.com/phoxal/robot-rover)
+- [Studio source, build instructions, and CLI](https://github.com/phoxal/studio)
+- [Portable Rust SDK and procedural macros](https://github.com/phoxal/phoxal)
+- [Phoxal’s long-term direction and principles](https://phoxal.com/)
 - [Community standards and reusable workflows](https://github.com/phoxal/.github)
 
-Repository-specific documentation is the authority for current APIs, commands, support, contribution, and licensing details.
-
-<p>
-Follow the build.<br>
-Challenge the architecture.<br>
-<a href="mailto:info@phoxal.com">Start a conversation</a>.
-</p>
+Questions about Phoxal can go to [info@phoxal.com](mailto:info@phoxal.com).
