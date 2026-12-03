@@ -16,6 +16,8 @@ Its source and command-line tools live together in the Studio repository.
 
 - [Studio source, build instructions, and CLI](https://github.com/phoxal/studio)
 - [Portable Rust SDK and procedural macros](https://github.com/phoxal/phoxal)
+- [Reusable Components, Systems, Scenes and Behaviors](https://github.com/phoxal/library)
+- [Complete Studio Projects and Scenarios](https://github.com/phoxal/examples)
 - [Phoxal’s long-term direction and principles](https://phoxal.com/)
 - [Community standards and reusable workflows](https://github.com/phoxal/.github)
 
