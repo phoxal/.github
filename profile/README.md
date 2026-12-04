@@ -1,33 +1,22 @@
 <div align="center">
 
-<h1><img src="https://raw.githubusercontent.com/phoxal/.github/main/profile/assets/phoxal-wordmark.png" alt="PHOXAL" width="360" height="120"></h1>
+<h1><img src="https://raw.githubusercontent.com/phoxal/.github/main/profile/assets/phoxal-wordmark.png" alt="Phoxal" width="360" height="120"></h1>
 
-### Build robots that improve without giving up control.
+**Open-source robotics engineering**
 
-Open source · Pre-1.0 · Under active development
-
-[Project vision](https://phoxal.com) · [Framework](https://github.com/phoxal/framework) · [Developer CLI](https://github.com/phoxal/cargo) · [Reference robot](https://github.com/phoxal/robot-rover)
+[Phoxal Studio](https://studio.phoxal.com/) · [Runnable examples](https://github.com/phoxal/examples) · [Project vision](https://phoxal.com/)
 
 </div>
 
-Phoxal is an open-source robotics framework for turning robot experience into observable, repeatable, and deliberately evaluated improvements.
+Phoxal Studio brings mechanical design, Rust application development, simulation, and repeatable robot tests into one desktop application.
+The CLI exposes the same engineering workflows for scripts and automation.
+Studio is in development toward its first stable release.
 
-> Every execution should produce evidence for a better next release.
+| Repository | Start here for |
+| --- | --- |
+| [Studio](https://github.com/phoxal/studio) | Desktop app, CLI, and source builds |
+| [Phoxal SDK](https://github.com/phoxal/phoxal) | Portable Rust contracts and procedural macros |
+| [Library](https://github.com/phoxal/library) | Reusable Components, Systems, Behaviors, and Scenes |
+| [Examples](https://github.com/phoxal/examples) | Complete Studio Projects and reproducible Scenarios |
 
-Phoxal keeps authoring, deterministic validation, simulation, execution, observation, evaluation, and explicit promotion in one coherent, inspectable lifecycle.
-
-## Explore
-
-- [Project vision and public introduction](https://phoxal.com)
-- [Reusable framework and contracts](https://github.com/phoxal/framework)
-- [Developer CLI and execution workflows](https://github.com/phoxal/cargo)
-- [Public rover reference application](https://github.com/phoxal/robot-rover)
-- [Community standards and reusable workflows](https://github.com/phoxal/.github)
-
-Repository-specific documentation is the authority for current APIs, commands, support, contribution, and licensing details.
-
-<p>
-Follow the build.<br>
-Challenge the architecture.<br>
-<a href="mailto:info@phoxal.com">Start a conversation</a>.
-</p>
+[General inquiries](mailto:info@phoxal.com) · [Security reporting and shared workflows](https://github.com/phoxal/.github#report-a-security-vulnerability)
