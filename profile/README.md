@@ -1,24 +1,22 @@
 <div align="center">
 
-<h1><img src="https://raw.githubusercontent.com/phoxal/.github/main/profile/assets/phoxal-wordmark.png" alt="PHOXAL" width="360" height="120"></h1>
+<h1><img src="https://raw.githubusercontent.com/phoxal/.github/main/profile/assets/phoxal-wordmark.png" alt="Phoxal" width="360" height="120"></h1>
 
-### Open-source robotics engineering
+**Open-source robotics engineering**
 
-[Phoxal Studio](https://github.com/phoxal/studio) · [Rust SDK](https://github.com/phoxal/phoxal) · [Project vision](https://phoxal.com/)
+[Phoxal Studio](https://studio.phoxal.com/) · [Runnable examples](https://github.com/phoxal/examples) · [Project vision](https://phoxal.com/)
 
 </div>
 
-Phoxal Studio brings robot design, Rust application development, simulation, and repeatable testing into one desktop application.
-Studio is in active development toward the first stable release.
-Its source and command-line tools live together in the Studio repository.
+Phoxal Studio brings mechanical design, Rust application development, simulation, and repeatable robot tests into one desktop application.
+The CLI exposes the same engineering workflows for scripts and automation.
+Studio is in development toward its first stable release.
 
-## Explore
+| Repository | Start here for |
+| --- | --- |
+| [Studio](https://github.com/phoxal/studio) | Desktop app, CLI, and source builds |
+| [Phoxal SDK](https://github.com/phoxal/phoxal) | Portable Rust contracts and procedural macros |
+| [Library](https://github.com/phoxal/library) | Reusable Components, Systems, Behaviors, and Scenes |
+| [Examples](https://github.com/phoxal/examples) | Complete Studio Projects and reproducible Scenarios |
 
-- [Studio source, build instructions, and CLI](https://github.com/phoxal/studio)
-- [Portable Rust SDK and procedural macros](https://github.com/phoxal/phoxal)
-- [Reusable Components, Systems, Scenes and Behaviors](https://github.com/phoxal/library)
-- [Complete Studio Projects and Scenarios](https://github.com/phoxal/examples)
-- [Phoxal’s long-term direction and principles](https://phoxal.com/)
-- [Community standards and reusable workflows](https://github.com/phoxal/.github)
-
-Questions about Phoxal can go to [info@phoxal.com](mailto:info@phoxal.com).
+[General inquiries](mailto:info@phoxal.com) · [Security reporting and shared workflows](https://github.com/phoxal/.github#report-a-security-vulnerability)
